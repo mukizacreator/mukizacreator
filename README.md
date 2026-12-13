@@ -58,8 +58,8 @@ I work with and continue learning technologies across web development and softwa
 
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f1f7-1f1fc.png" width="20" /> Based in Rwanda
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f393.png" width="20" /> Advanced Level certificate in **Computer System and Architecture (CSA)** from Karenge Adventist Secondary School (KASS)
-- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f31f.png" width="20" /> Founder of **The Star**, a small two-person studio working alongside **Ornella Mutuyimana**
-- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a1.png" width="20" /> Interested in AI, web and desktop software, developer tools, and technology with practical value
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f31f.png" width="20" /> Founder of **The Star**, a small two-person company.
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4a1.png" width="20" /> Interested in Computer Engineering, IT-related carreer, AI, mobile, web and desktop software, developer tools, and technology with practical value
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f331.png" width="20" /> Focused on continuous learning, building projects, and improving my engineering skills
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f52d.png" width="20" /> Planning and developing more projects; this profile will continue to evolve as I publish new work
 
