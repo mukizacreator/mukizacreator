@@ -1,31 +1,47 @@
-# Hi, I'm Emmanuel Mukiza 👋
+# Hi, I'm Emmanuel Mukiza :wave:
 
-**Rwandan developer & founder of [The Star🌟](https://deeprwa.agentdomains.co)** — building practical software that solves locally relevant problems.
+I'm a developer from Rwanda who enjoys turning ideas into useful, accessible software. I work across web development, AI-powered applications, and Linux tools—with an interest in building technology that can serve people in Rwanda and beyond.
 
-I build full-stack web apps with a focus on AI, accessibility, and real-world utility for Rwanda and beyond.
+I maintain and develop several projects, including **DeepRWA AI**, **OnlineFileConverter**, and **Unisc Recorder**. I'm continually learning, exploring new ideas, and working on more projects.
 
----
+## :rocket: Projects
 
-## 🚀 Projects
+### [DeepRWA AI — Your AI Guide to Rwanda](https://deeprwa.agentdomains.co)
+An AI assistant focused on Rwanda, designed to help people explore the country's history, culture, tourism, geography, education, agriculture, and everyday topics.
 
-### [DeepRWA — Your AI Guide to Rwanda](https://deeprwa.agentdomains.co)
-A free, multilingual AI assistant specialised in everything about Rwanda — history, culture, tourism, geography, education, agriculture, and daily life.
+- :brain: Multi-provider AI fallback approach
+- :earth_africa: Multilingual responses, including Kinyarwanda, English, French, Swahili, Arabic, Chinese, and more
+- :paperclip: Support for image, PDF, and text-file input
+- :speech_balloon: Chat history, message versioning, and public sharing
+- :closed_lock_with_key: Account security features, including email verification and optional two-factor authentication
+- :iphone: Responsive experience across phones, tablets, and desktop devices
 
-- 🧠 Multi-provider AI waterfall (Groq, Gemini, Cloudflare, OpenRouter, NVIDIA, Pollinations)
-- 🌍 Answers in any language — Kinyarwanda, English, French, Swahili, Arabic, Chinese, and more
-- 📎 Reads images, PDFs, and text files
-- 💬 Persistent chat history, message versioning, public sharing
-- 🔐 Email-verified signup, optional 2FA, per-device session control
-- 📱 Fully responsive — phones, tablets, foldables, touch laptops, desktops
+**Live app:** [deeprwa.agentdomains.co](https://deeprwa.agentdomains.co)  
+**Source code:** [mukizacreator/deeprwa](https://github.com/mukizacreator/deeprwa)
 
-**Live:** [deeprwa.agentdomains.co](https://deeprwa.agentdomains.co) · **Source:** [github.com/mukizacreator/deeprwa](https://github.com/mukizacreator/deeprwa)
+### [Unisc Recorder](https://github.com/mukizacreator/unisc-recorder)
+A free Linux screen-recording application. This project reflects my interest in desktop software and tools that support practical workflows.
+
+**Repository:** [mukizacreator/unisc-recorder](https://github.com/mukizacreator/unisc-recorder)
 
 ### [OnlineFileConverter](https://github.com/mukizacreator/onlinefileconverter)
-A browser-based file-conversion tool. Built with plain HTML/JavaScript for maximum portability.
+A browser-based file-conversion project built with plain HTML and JavaScript, with portability and simplicity in mind.
 
----
+**Repository:** [mukizacreator/onlinefileconverter](https://github.com/mukizacreator/onlinefileconverter)
 
-## 🛠️ Tech I work with
+### More projects
+These repositories are part of my ongoing development work. I expect this profile to grow as I build, experiment, and publish additional projects.
+
+**Browse all repositories:** [github.com/mukizacreator?tab=repositories](https://github.com/mukizacreator?tab=repositories)
+
+## :hammer_and_wrench: Technologies & Tools
+
+I work with and continue learning technologies across web development and software engineering, including:
+
+- **Languages & web:** JavaScript, HTML5, CSS3
+- **Backend & frameworks:** Node.js, Express
+- **Data & services:** PostgreSQL, Supabase
+- **Development tools & deployment:** Git, Render
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
@@ -37,29 +53,30 @@ A browser-based file-conversion tool. Built with plain HTML/JavaScript for maxim
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![Render](https://img.shields.io/badge/Render-000000?style=flat&logo=render&logoColor=white)
 
----
+## :man_technologist: About Me
 
-## 📌 About me
+- :rwanda: Based in Rwanda
+- :mortar_board: Advanced Level certificate in **Computer System and Architecture (CSA)** from Karenge Adventist Secondary School (KASS)
+- :star2: Founder of **The Star**, a small two-person studio working alongside **Ornella Mutuyimana**
+- :bulb: Interested in AI, web and desktop software, developer tools, and technology with practical value
+- :seedling: Focused on continuous learning, building projects, and improving my engineering skills
+- :telescope: Planning and developing more projects; this profile will continue to evolve as I publish new work
 
-- 🇷🇼 Based in **Rwanda**
-- 🎓 Advanced Level certificate in **Computer System and Architecture (CSA)** — Karenge Adventist Secondary School (KASS)
-- 🏢 Founder of **The Star🌟**, a two-person studio alongside **Ms. Ornella Mutuyimana**
-- 💡 Interested in AI, developer tooling, and software that serves African users first
-- 🌱 Always building — new projects land here regularly
-
----
-
-## 📊 GitHub activity
+## :chart_with_upwards_trend: GitHub
 
 ![Emmanuel's GitHub stats](https://github-readme-stats.vercel.app/api?username=mukizacreator&show_icons=true&theme=dark&hide_border=true)
 
+Explore my work, repositories, and ongoing experiments: [GitHub profile](https://github.com/mukizacreator)
+
+## :link: Links
+
+- :computer: **GitHub:** [@mukizacreator](https://github.com/mukizacreator)
+- **All repositories:** [Browse projects](https://github.com/mukizacreator?tab=repositories)
+- :globe_with_meridians: **DeepRWA AI:** [Open the live app](https://deeprwa.agentdomains.co)
+- **DeepRWA AI source:** [View repository](https://github.com/mukizacreator/deeprwa)
+- **Unisc Recorder:** [View repository](https://github.com/mukizacreator/unisc-recorder)
+- **OnlineFileConverter:** [View repository](https://github.com/mukizacreator/onlinefileconverter)
+
 ---
 
-## 🔗 Connect
-
-- 🌐 **DeepRWA**: [deeprwa.agentdomains.co](https://deeprwa.agentdomains.co)
-- 💻 **GitHub**: [@mukizacreator](https://github.com/mukizacreator)
-
----
-
-*Building things that matter — one project at a time.*
+*I build, learn, and keep exploring—one project at a time.*
