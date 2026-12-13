@@ -39,7 +39,7 @@ These repositories are part of my ongoing development work. I expect this profil
 
 I work with and continue learning technologies across web development and software engineering, including:
 
-- **Languages & web:** JavaScript, HTML5, CSS3
+- **Languages & web:** JavaScript, HTML5, CSS3, python
 - **Backend & frameworks:** Node.js, Express
 - **Data & services:** PostgreSQL, Supabase
 - **Development tools & deployment:** Git, Render
