@@ -1,6 +1,6 @@
 # Hi, I'm Emmanuel Mukiza <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f44b.png" width="32" />
 
-I'm a developer from Rwanda who enjoys turning ideas into useful, accessible software. I work across web development, AI-powered applications, and Linux tools—with an interest in building technology that can serve people in Rwanda and beyond.
+I'm a developer from Rwanda who enjoys turning ideas into useful, accessible software. I work across web development, AI-powered applications, and Linux tools-with an interest in building technology that can serve people in Rwanda and beyond.
 
 I maintain and develop several projects, including **DeepRWA AI**, **OnlineFileConverter**, and **Unisc Recorder**. I'm continually learning, exploring new ideas, and working on more projects.
 
@@ -80,4 +80,4 @@ Explore my work, repositories, and ongoing experiments: [GitHub profile](https:/
 
 ---
 
-*I build, learn, and keep exploring—one project at a time.*
+*I build, learn, and keep exploring-one project at a time.*
