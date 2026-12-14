@@ -6,7 +6,7 @@ I maintain and develop several projects, including **DeepRWA AI**, **OnlineFileC
 
 ## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png" width="24" /> Projects
 
-### [DeepRWA AI — Your AI Guide to Rwanda](https://deeprwa.kozow.com)
+### [DeepRWA AI — Your AI Guide to Rwanda](https://www.deeprwa.kozow.com)
 An AI assistant focused on Rwanda, designed to help people explore the country's history, culture, tourism, geography, education, agriculture, and everyday topics.
 
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f9e0.png" width="20" /> Multi-provider AI fallback approach
