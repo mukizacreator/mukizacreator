@@ -6,7 +6,7 @@ I maintain and develop several projects, including **DeepRWA AI**, **OnlineFileC
 
 ## <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f680.png" width="24" /> Projects
 
-### [DeepRWA AI — Your AI Guide to Rwanda](https://deeprwa.agentdomains.co)
+### [DeepRWA AI — Your AI Guide to Rwanda](https://deeprwa.kozow.com)
 An AI assistant focused on Rwanda, designed to help people explore the country's history, culture, tourism, geography, education, agriculture, and everyday topics.
 
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f9e0.png" width="20" /> Multi-provider AI fallback approach
@@ -16,7 +16,7 @@ An AI assistant focused on Rwanda, designed to help people explore the country's
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f510.png" width="20" /> Account security features, including email verification and optional two-factor authentication
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4f1.png" width="20" /> Responsive experience across phones, tablets, and desktop devices
 
-**Live app:** [deeprwa.agentdomains.co](https://deeprwa.agentdomains.co) or [www.deeprwa.kozow.com](https://www.deeprwa.kozow.com/)  
+**Live app:** [www.deeprwa.kozow.com](https://www.deeprwa.kozow.com/)  
 **Source code:** [mukizacreator/deeprwa](https://github.com/mukizacreator/deeprwa)
 
 ### [Unisc Recorder](https://github.com/mukizacreator/unisc-recorder)
@@ -73,7 +73,7 @@ Explore my work, repositories, and ongoing experiments: [GitHub profile](https:/
 
 - <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f4bb.png" width="20" /> **GitHub:** [@mukizacreator](https://github.com/mukizacreator)
 - **All repositories:** [Browse projects](https://github.com/mukizacreator?tab=repositories)
-- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f310.png" width="20" /> **DeepRWA AI:** [Open the live app](https://deeprwa.agentdomains.co) or [Alternate URL](https://www.deeprwa.kozow.com/)
+- <img src="https://github.githubassets.com/images/icons/emoji/unicode/1f310.png" width="20" /> **DeepRWA AI:** (https://www.deeprwa.kozow.com/)
 - **DeepRWA AI source:** [View repository](https://github.com/mukizacreator/deeprwa)
 - **Unisc Recorder:** [View repository](https://github.com/mukizacreator/unisc-recorder)
 - **OnlineFileConverter:** [View repository](https://github.com/mukizacreator/onlinefileconverter) or [Live app](https://onlinefileconverter.onrender.com/)
